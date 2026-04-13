@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عرض فني: متجر قفل تك - إعادة التصميم وSEO</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            950: '#020617',
+                            900: '#0f172a',
+                            800: '#1e293b',
+                        },
+                        brand: {
+                            emerald: '#10b981',
+                            gold: '#f59e0b',
+                            cyan: '#06b6d4',
+                            blue: '#38bdf8',
+                            purple: '#8b5cf6',
+                            pink: '#ec4899',
+                            yellow: '#facc15'
+                        }
+                    },
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { 
+            font-family: 'Cairo', sans-serif; 
+            background-color: #020617; 
+            color: #f1f5f9; 
+            scroll-behavior: smooth;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(6, 182, 212, 0.05) 0%, transparent 20%),
+                radial-gradient(circle at 90% 80%, rgba(245, 158, 11, 0.05) 0%, transparent 20%);
+        }
+
+        .glass-panel { 
+            background: rgba(30, 41, 59, 0.4); 
+            backdrop-filter: blur(12px); 
+            border: 1px solid rgba(255, 255, 255, 0.05); 
+            border-radius: 1.5rem;
+        }
+
+        .accent-line {
+            height: 4px;
+            width: 60px;
+            background: linear-gradient(90deg, #06b6d4, transparent);
+            border-radius: 2px;
+            margin-top: 0.5rem;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.6s ease-out;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            height: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.05);
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: rgba(6, 182, 212, 0.5);
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Header Section -->
+    <header class="relative flex flex-col justify-center items-center text-center px-6 overflow-hidden pt-20 pb-10">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-brand-cyan/10 blur-[120px] rounded-full -z-10 animate-pulse-slow"></div>
+        
+        <div class="relative group mb-8 bg-white/5 py-4 px-8 rounded-3xl backdrop-blur-sm border border-white/10 animate-float">
+            <h1 class="text-2xl md:text-4xl font-black tracking-wider text-white">متجر قفل تك</h1>
+            <div class="text-brand-cyan text-sm font-semibold mt-1">المنصة: زد · نشاط تقني</div>
+        </div>
+        
+        <div class="space-y-4 max-w-4xl relative z-10">
+            <h2 class="text-brand-gold font-bold text-3xl md:text-5xl mt-4 leading-tight">عرض فني: إعادة تصميم المتجر + تحسين SEO</h2>
+            <p class="text-slate-400 max-w-2xl mx-auto mt-6 text-sm md:text-lg leading-relaxed">
+                تحسين تجربة المستخدم ورفع معدل التحويل، بالإضافة إلى زيادة الظهور في نتائج البحث في Google، مما يساهم في جذب عملاء مستهدفين وزيادة المبيعات بشكل مستمر.
+            </p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 max-w-6xl pb-24 space-y-24 mt-8">
+
+        <!-- Phase 1: UI/UX Redesign -->
+        <section class="reveal space-y-8">
+            <div class="flex items-center gap-4">
+                <span class="text-4xl font-black opacity-20 text-brand-cyan">01</span>
+                <div>
+                    <h2 class="text-2xl font-black text-white">أولاً: إعادة تصميم المتجر (UI/UX)</h2>
+                    <div class="accent-line !bg-gradient-to-r !from-brand-cyan !to-transparent"></div>
+                </div>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Goal & Info -->
+                <div class="lg:col-span-1 space-y-6">
+                    <div class="glass-panel p-6 border-t-4 border-t-brand-cyan">
+                        <h3 class="text-brand-cyan font-bold mb-3 flex items-center gap-2">
+                            <span>🎯</span> الهدف
+                        </h3>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            تحسين شكل المتجر وتجربة المستخدم بما يعكس هوية احترافية ويزيد من ثقة العميل، مما يساهم في رفع معدل التحويل وتحسين تجربة التسوق.
+                        </p>
+                    </div>
+                    <div class="glass-panel p-6 bg-brand-cyan/5 border border-brand-cyan/20">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-slate-400 text-xs">مدة التنفيذ</span>
+                            <span class="text-white font-bold">7 – 10 أيام عمل</span>
+                        </div>
+                        <p class="text-[10px] text-brand-cyan mt-4 font-bold bg-brand-cyan/10 p-2 rounded border border-brand-cyan/20">
+                            ملاحظة: إعادة بناء الهوية البصرية (Rebranding) مقدمة مجاناً ضمن العرض.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Scope of Work -->
+                <div class="lg:col-span-2 glass-panel p-8">
+                    <h3 class="text-white font-bold mb-6 flex items-center gap-2">
+                        <span>🛠️</span> نطاق العمل
+                    </h3>
+                    <div class="grid md:grid-cols-2 gap-y-4 gap-x-8 text-sm text-slate-300">
+                        <div class="flex items-start gap-3">
+                            <span class="text-brand-cyan">✦</span>
+                            <p>إعادة تصميم الصفحة الرئيسية بشكل احترافي</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-brand-cyan">✦</span>
+                            <p>تحسين تجربة المستخدم (سهولة التصفح)</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-brand-cyan">✦</span>
+                            <p>تحسين عرض المنتجات والأقسام</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-brand-cyan">✦</span>
+                            <p>تحسين تصميم صفحة المنتج وصفحة "من نحن"</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-brand-cyan">✦</span>
+                            <p>تحسين صفحة تواصل معنا وتجربة الجوال</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-brand-cyan">✦</span>
+                            <p>تنظيم Layout المتجر لدعم قرار الشراء</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-brand-cyan">✦</span>
+                            <p>تحسين أزرار Call To Action والبنرات</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-brand-cyan">✦</span>
+                            <p>ضبط تناسق الألوان والخطوط مع الهوية</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Phase 2: SEO Strategy -->
+        <section class="reveal space-y-8">
+            <div class="flex items-center gap-4">
+                <span class="text-4xl font-black opacity-20 text-brand-gold">02</span>
+                <div>
+                    <h2 class="text-2xl font-black text-white">ثانياً: تحسين محركات البحث (SEO)</h2>
+                    <div class="accent-line !bg-gradient-to-r !from-brand-gold !to-transparent"></div>
+                </div>
+            </div>
+
+            <div class="glass-panel p-6 border-r-4 border-r-brand-gold mb-8">
+                <p class="text-sm text-slate-300"><strong class="text-brand-gold">الهدف:</strong> تحسين ظهور المتجر في نتائج البحث وزيادة عدد الزيارات المستهدفة، مما يساعد في تحقيق نمو مستمر في عدد الطلبات والمبيعات.</p>
+            </div>
+
+            <!-- SEO Months -->
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Month 1 -->
+                <div class="glass-panel p-6 border-t-4 border-t-brand-emerald relative overflow-hidden">
+                    <div class="absolute -right-4 -top-4 opacity-5 text-4xl font-black">M1</div>
+                    <h4 class="text-brand-emerald font-bold mb-4">الشهر الأول (التأسيس)</h4>
+                    <ul class="space-y-4 text-[11px] text-slate-300">
+                        <li><strong class="text-white block">1. الربط التقني:</strong> Search Console, Analytics, Tag Manager, Merchant Center.</li>
+                        <li><strong class="text-white block">2. التحليل الشامل:</strong> تحديد نقاط القوة والضعف وتقديم توصيات عملية.</li>
+                        <li><strong class="text-white block">3. المنافسين:</strong> دراسة أهم 3 منافسين وتحليل الكلمات المفتاحية.</li>
+                        <li><strong class="text-white block">4. تهيئة الأقسام:</strong> تحسين بنية الأقسام والعناوين والوصف التعريفي.</li>
+                        <li><strong class="text-white block">5. تحسين 30 منتج:</strong> Meta titles, Descriptions, Alt Tags, Internal links.</li>
+                        <li><strong class="text-white block">6. خطة المحتوى:</strong> إعداد 10 مقالات حصرية متوافقة مع الـ SEO.</li>
+                    </ul>
+                </div>
+
+                <!-- Month 2 -->
+                <div class="glass-panel p-6 border-t-4 border-t-brand-blue relative overflow-hidden">
+                    <div class="absolute -right-4 -top-4 opacity-5 text-4xl font-black">M2</div>
+                    <h4 class="text-brand-blue font-bold mb-4">الشهر الثاني (التطوير)</h4>
+                    <ul class="space-y-4 text-[11px] text-slate-300">
+                        <li><strong class="text-white block">1. استمرارية التحسين:</strong> تحسين 30 منتج إضافي وصفحات الأقسام.</li>
+                        <li><strong class="text-white block">2. التنفيذ:</strong> استكمال تنفيذ خطة المحتوى (المقالات).</li>
+                        <li><strong class="text-white block">3. الأداء التقني:</strong> تحسين سرعة الموقع وتجربة المستخدم.</li>
+                        <li><strong class="text-white block">4. الربط الداخلي:</strong> تعزيز الربط بين الصفحات لتقوية الأرشفة.</li>
+                        <li><strong class="text-white block">5. المراقبة:</strong> متابعة ترتيب الكلمات المفتاحية بشكل دوري.</li>
+                    </ul>
+                </div>
+
+                <!-- Month 3 -->
+                <div class="glass-panel p-6 border-t-4 border-t-brand-purple relative overflow-hidden">
+                    <div class="absolute -right-4 -top-4 opacity-5 text-4xl font-black">M3</div>
+                    <h4 class="text-brand-purple font-bold mb-4">الشهر الثالث (النتائج)</h4>
+                    <ul class="space-y-4 text-[11px] text-slate-300">
+                        <li><strong class="text-white block">1. شمولية المتجر:</strong> تحسين باقي المنتجات المتبقية.</li>
+                        <li><strong class="text-white block">2. المحتوى:</strong> استكمال نشر وتنسيق كافة المقالات.</li>
+                        <li><strong class="text-white block">3. تحسين CTR:</strong> العمل على زيادة نسبة النقر إلى الظهور.</li>
+                        <li><strong class="text-white block">4. الصدارة:</strong> تحسين ترتيب الكلمات الرئيسية في الصفحة الأولى.</li>
+                        <li><strong class="text-white block">5. التقرير النهائي:</strong> تحليل النتائج وتطوير استراتيجية النمو القادم.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Expected Results -->
+        <section class="reveal space-y-8">
+            <div class="flex items-center gap-4">
+                <span class="text-4xl font-black opacity-20 text-brand-emerald">03</span>
+                <div>
+                    <h2 class="text-2xl font-black text-white">النتائج المتوقعة</h2>
+                    <div class="accent-line !bg-gradient-to-r !from-brand-emerald !to-transparent"></div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+                <div class="glass-panel p-4 text-center border-b-2 border-b-brand-cyan">
+                    <span class="block text-xl mb-1">🔍</span>
+                    <p class="text-[10px] text-slate-200">زيادة الظهور في البحث</p>
+                </div>
+                <div class="glass-panel p-4 text-center border-b-2 border-b-brand-emerald">
+                    <span class="block text-xl mb-1">📈</span>
+                    <p class="text-[10px] text-slate-200">زيادة الزيارات المستهدفة</p>
+                </div>
+                <div class="glass-panel p-4 text-center border-b-2 border-b-brand-gold">
+                    <span class="block text-xl mb-1">🥇</span>
+                    <p class="text-[10px] text-slate-200">تحسين ترتيب الكلمات</p>
+                </div>
+                <div class="glass-panel p-4 text-center border-b-2 border-b-brand-purple">
+                    <span class="block text-xl mb-1">🔄</span>
+                    <p class="text-[10px] text-slate-200">تحسين معدل التحويل</p>
+                </div>
+                <div class="glass-panel p-4 text-center border-b-2 border-b-brand-pink">
+                    <span class="block text-xl mb-1">💰</span>
+                    <p class="text-[10px] text-slate-200">نمو مستمر في المبيعات</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Investment Section -->
+        <section class="reveal space-y-8 pb-12">
+            <div class="flex items-center gap-4">
+                <span class="text-4xl font-black opacity-20 text-brand-pink">04</span>
+                <div>
+                    <h2 class="text-2xl font-black text-white">تفاصيل الاستثمار</h2>
+                    <div class="accent-line !bg-gradient-to-r !from-brand-pink !to-transparent"></div>
+                </div>
+            </div>
+
+            <div class="glass-panel p-8 max-w-2xl mx-auto border border-brand-gold/30 relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-4">
+                    <span class="bg-brand-gold text-navy-950 font-bold px-3 py-1 rounded-bl-xl text-xs">عرض خاص</span>
+                </div>
+                
+                <div class="space-y-6">
+                    <div class="flex justify-between items-center border-b border-white/5 pb-4">
+                        <div>
+                            <h5 class="text-white font-bold">إعادة تصميم المتجر</h5>
+                            <p class="text-xs text-brand-cyan">تشمل تحسين UI/UX</p>
+                        </div>
+                        <div class="text-left">
+                            <span class="text-slate-500 line-through text-xs block">2800 ريال</span>
+                            <span class="text-brand-cyan font-black">2000 ريال</span>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-center border-b border-white/5 pb-4">
+                        <div>
+                            <h5 class="text-white font-bold">إعادة بناء الهوية (Rebranding)</h5>
+                            <p class="text-xs text-brand-emerald">هوية بصرية كاملة</p>
+                        </div>
+                        <div class="text-left">
+                            <span class="text-brand-emerald font-black">مجاناً</span>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-center border-b border-white/5 pb-4">
+                        <div>
+                            <h5 class="text-white font-bold">تحسين محركات البحث (3 شهور)</h5>
+                            <p class="text-xs text-brand-gold">خطة شاملة 90 يوم</p>
+                        </div>
+                        <div class="text-left">
+                            <span class="text-slate-500 line-through text-xs block">4500 ريال</span>
+                            <span class="text-brand-gold font-black">4000 ريال</span>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 flex justify-between items-end">
+                        <div class="text-slate-400 text-sm">إجمالي الاستثمار</div>
+                        <div class="text-center">
+                            <div class="text-4xl font-black text-white">6000 <span class="text-sm">ريال</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-navy-900 border-t border-white/5 py-16 px-6 text-center">
+        <div class="container mx-auto space-y-8">
+            <img src="https://i.ibb.co/XfxF1p9p/file.jpg" alt="Richline Logo" class="h-16 w-auto mx-auto rounded-xl opacity-60">
+            <p class="text-slate-500 text-xs max-w-md mx-auto leading-relaxed">
+                نحن نؤمن أن التميز التقني يبدأ بتجربة مستخدم ذكية وينتهي بظهور قوي في النتائج الأولى.
+            </p>
+            <div class="pt-8 border-t border-white/5">
+                <p class="text-[10px] text-slate-700 font-bold tracking-widest uppercase">
+                    TECHNICAL PROPOSAL BY <span class="text-brand-cyan">RICHLINE AGENCY</span> &copy; 2026
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+    </script>
+</body>
+</html>
